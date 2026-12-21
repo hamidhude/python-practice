@@ -1,6 +1,6 @@
 # Python Practice
 
-A collection of Python projects developed through project-based
+An ongoing collection of Python projects developed through project-based
 learning to strengthen my programming and problem-solving skills.
 
 ## Learning Objectives
