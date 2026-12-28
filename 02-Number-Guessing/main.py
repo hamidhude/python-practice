@@ -1,46 +1,42 @@
 import random
 
-answer1 = "Too low! Try again: "
-answer2 = "Too high! Try again: "
-answer4 = "This is Invalid! Try again: "
+too_low_message = "Too low! Try again: "
+too_high_message = "Too high! Try again: "
+invalid_input_message = "This is Invalid! Try again: "
 
-min_n = input(" Give me your min Value: ")
-min_n = int(min_n)
-max_n = input(" Give me your max Value: ")
-max_n = int(max_n)
-Random_number=random.randint(min_n, max_n)
+while True:
+    min_number = input("Give me your min Value: ")
+    max_number = input("Give me your max Value: ")
+
+    try:
+        min_number = int(min_number)
+        max_number = int(max_number)
+        if min_number >= max_number:
+            print("The minimum must be less than the maximum. Try again.")
+            continue
+        secret_number = random.randint(min_number, max_number)
+        break
+    except ValueError:
+        print("This is not a number! Try again: ")
 
 total_attempts = 0
 
 while True:
-    Guess = input(f"Guess the number (between {min_n} and {max_n}): ")
+    guess = input(f"Guess the number (between {min_number} and {max_number}): ")
+    total_attempts += 1
     try:
-        Guess = int(Guess)
-        break
+        guess = int(guess)
     except ValueError:
         print("This is not a number! Try again: ")
-while Guess != Random_number:
-    if Guess<min_n or Guess>max_n:
-        total_attempts+=1
-        Guess = input(answer4)
-        Guess = int(Guess)
-    elif Guess < Random_number:
-        total_attempts+=1
-        Guess = input(answer1)
-        Guess = int(Guess)
-    elif Guess > Random_number:
-        total_attempts+=1
-        Guess = input(answer2)
-        Guess = int(Guess)
+        continue
+    if guess < min_number or guess > max_number:
+        print(invalid_input_message)
+    elif guess < secret_number:
+        print(too_low_message)
+    elif guess > secret_number:
+        print(too_high_message)
     else:
-        total_attempts+=1
-        Guess = input(answer4)
-        Guess = int(Guess)
-if Guess == Random_number:
-    total_attempts+=1
-    print(f"Congractulations! you guessed the number in {total_attempts} attempts.")
-
-    
-        
-
+        break
+if guess == secret_number:
+    print(f"Congratulations! you guessed the number in {total_attempts} attempt.")
 
