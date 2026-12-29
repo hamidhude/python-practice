@@ -16,7 +16,7 @@ learning to strengthen my programming and problem-solving skills.
 ## Project Roadmap
 
 - [x] 01 - [Dice Rolling Game](01-dice-rolling/)
-- [ ] 02 - Number Guessing Game
+- [x] 02 - [Number Guessing Game](02-Number-Guessing/)
 - [ ] 03 - Rock, Paper, Scissors
 - [ ] 04 - QR Code Generator
 - [ ] 05 - Currency Converter
