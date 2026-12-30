@@ -17,7 +17,7 @@ learning to strengthen my programming and problem-solving skills.
 
 - [x] 01 - [Dice Rolling Game](01-dice-rolling/)
 - [x] 02 - [Number Guessing Game](02-Number-Guessing/)
-- [ ] 03 - Rock, Paper, Scissors
+- [x] 03 - [Rock, Paper, Scissors](03-rock-paper-scissors/)
 - [ ] 04 - QR Code Generator
 - [ ] 05 - Currency Converter
 - [ ] 06 - Quiz Game
