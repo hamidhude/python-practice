@@ -4,7 +4,7 @@ r = "🪨"
 p = "📄"
 s = "✂️" 
 
-elements = [r,p,s]
+elements = [r, p, s]
 
 
 while True:
@@ -25,7 +25,7 @@ while True:
     print(f"Computer chose {comp_choice}")
 
     if user_choice == comp_choice:
-        print("Its a draw")
+        print("It's a draw!")
 
     if user_choice != comp_choice:
 
@@ -38,9 +38,11 @@ while True:
         elif user_choice == s and comp_choice == r:
             print("You lose")
 
-        elif user_choice == r and comp_choice == s or user_choice == p and comp_choice == r or user_choice == s and comp_choice == p:
+        elif ((user_choice == r and comp_choice == s) or 
+              (user_choice == p and comp_choice == r) or 
+              (user_choice == s and comp_choice == p)):
             print("YOU WON!")
-            
+
     another_trial = input("Continue? (y/n): ")
     if another_trial == "y":
         continue
